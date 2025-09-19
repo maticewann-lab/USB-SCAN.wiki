@@ -8,4 +8,5 @@ Un IDE (Integrated Development Environment, ou Environnement de Développement I
 
 # Pour installer VS Code :
 
+Télécharge-le sur [code.visualstudio.com](https://code.visualstudio.com/) et lance l’installeur.
 Windows : Coche "Ajouter à PATH" et installe.
