@@ -15,4 +15,4 @@ Windows : Coche "Ajouter à PATH" et installe.
 
 Va sur [github.com](https://github.com/) et clique sur "Sign up".
 Renseigne ton email, un mot de passe, un nom d’utilisateur, puis valide.
-Vérifie ton email via le lien envoyé par GitHub.
+Vérifie ton email via le lien envoyé par GitHub. `input`
