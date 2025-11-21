@@ -1,6 +1,6 @@
 Voici le lien du dernier mémento python 3 v 2.1.2 
 
-https://scouv.lisn.upsaclay.fr/python-memento/index.fr.html
+[Mémento python 3](https://scouv.lisn.upsaclay.fr/python-memento/index.fr.html)
 
 Cliquer ensuite sur FR en haut de la page, puis télécharger le PDF. 
 
