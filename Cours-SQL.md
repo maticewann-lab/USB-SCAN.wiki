@@ -7,3 +7,5 @@ SQL (Structured Query Language) est un langage standardisé conçu pour interagi
 https://sqlite.org/index.html
 
 # Mémento SQLite
+
+https://antoinepernot.fr/data/Memento-Python.pdf
